@@ -3,7 +3,7 @@
 #### Name: *M-Unity*
 #### Birthday: *29.05.2009*
 #### Main Specialty: *Game Development with Godot or Unity*
-#### Subspecialty: *Python, Lua and Bash programming*
+#### Subspecialty: *Python, Lua and Bash scripting*
 ##### Moving to Codeberg (Even this repository is a mirror from Codeberg :3)
 # Current Projects:
 #### Personal Miscellaneous Projects:
